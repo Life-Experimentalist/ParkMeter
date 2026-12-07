@@ -86,3 +86,7 @@ Access the project at [http://127.0.0.1:8000/](http://127.0.0.1:8000/).
 ## Testing:
 
 - Write unit tests for models and views to ensure application stability and functionality.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
